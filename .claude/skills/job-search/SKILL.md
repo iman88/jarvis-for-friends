@@ -51,3 +51,5 @@ Show a short table: job (link), company, location/mode, why it fits, gaps, Easy 
 ## 6. Log
 
 Add a row to the top of `me/applications.md`: date, company, role (link), stage, material sent, next step (prep topics, gaps). Stages: Applied → Screening → Take-home → Interviews → Offer / Rejected / Withdrawn.
+
+When a recruiter or the company replies, switch to the follow-up skill.

@@ -47,6 +47,7 @@ Commands you can type later:
 - `/onboard`: update your preferences (countries, remote/hybrid, roles, pay)
 - `/cv`: build, review or tailor your CV
 - `/job-search`: find jobs and apply
+- `/follow-up`: you heard back? Paste the message: Jarvis saves the job, researches the company, checks the fit and prepares your interview
 
 ## Getting updates
 

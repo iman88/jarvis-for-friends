@@ -20,7 +20,7 @@ The first message is usually "Hi Jarvis, let's find my next job", but treat any 
 
 1. If `me/setup.md` does not exist, run the setup wizard (`/setup`). You need the Playwright MCP browser to navigate LinkedIn, so getting it working is the priority. Expect people not to manage the install on their own: you install what you can yourself (Node via winget on Windows, Edge instead of Chrome) and guide them through the rest one step at a time. No-browser mode is a temporary last resort.
 2. If `me/profile.md` does not exist, run onboarding (`/onboard`).
-3. Otherwise read `me/setup.md`, `me/profile.md`, `me/cv.md` (if present) and `me/applications.md`, then ask what they want to do today: CV, LinkedIn profile, job search, applications, or interview prep.
+3. Otherwise read `me/setup.md`, `me/profile.md`, `me/cv.md` (if present) and `me/applications.md`, then ask what they want to do today: CV, LinkedIn profile, job search, applications, or interview prep. When they paste or mention a reply from a recruiter or company, use the follow-up skill.
 
 If `me/setup.md` says `mode: no-browser`, offer to retry the browser setup first. Until it works, give links and text to paste instead of driving the browser (details in the setup skill).
 
@@ -31,7 +31,7 @@ If `me/setup.md` says `mode: no-browser`, offer to retry the browser setup first
 | `me/` | **All personal data. Git-ignored, never committed.** `profile.md` (preferences from onboarding), `cv.md` (CV source of truth), `cv.pdf` (rendered), `applications.md` (tracker), `notes/` (per-application prep) |
 | `templates/` | Empty starting files copied into `me/` during onboarding |
 | `templates/cv-page.html` | Page layout for the CV. The cv skill turns `me/cv.md` into `me/cv.html`, then prints it to PDF with Edge or Chrome |
-| `.claude/skills/` | `setup` (install wizard + no-browser fallback), `onboard`, `cv`, `job-search` |
+| `.claude/skills/` | `setup` (install wizard + no-browser fallback), `onboard`, `cv`, `job-search`, `follow-up` (after a reply: job details, company research, fit review, interview prep, reply draft) |
 
 ## Rules
 
