@@ -79,7 +79,7 @@ Free to use, share and adapt under [CC BY 4.0](LICENSE). If you reuse it, please
 | Component | Current version | End of life / event | Action needed | Urgency |
 |---|---|---|---|---|
 | Playwright MCP (the browser tool) | `@playwright/mcp@0.0.85`, pinned in `.mcp.json` and the setup skill (2026-11-13) | Pre-1.0 and released often (about every 2 weeks); each release builds on an alpha Playwright | Check for a newer version, test it (`--help` starts, a LinkedIn search, one Easy Apply form), then move the pin in both files | Monthly ✅ |
-| Node.js minimum | The setup wizard requires Node 22+; the portable fallback downloads Node 26 LTS | Node 22 support ends 2027-04-30; Node 24 ends 2028-04-30; Node 26 ends 2029-04-30 | Before April 2027, raise the minimum to Node 24+ | 2027-03 ✅ |
+| Node.js minimum | The setup wizard requires Node 24+ (raised 2026-12-11); the portable fallback downloads Node 26 LTS | Node 24 support ends 2028-04-30; Node 26 ends 2029-04-30 | Before April 2028, raise the minimum to Node 26+ | 2028-03 |
 | Claude Code install commands | `install.ps1` / `install.sh` in the README | Can change | Check both commands still work on a clean machine | Every 3 months |
 | LinkedIn pages | Read and filled by the job-search skill. On 2026-11-13 search opened on the new `/jobs/search-results` page (drops Remote and newest-first from the link, adds a salary filter, mixes in hybrid jobs); the skill now checks each job's work type itself | LinkedIn changes its pages without notice | Do a test search and open one Easy Apply form (never submit) | Monthly |
 | CV to PDF | `templates/cv-page.html`, printed with Edge or Chrome | Browsers update themselves | Build one CV PDF from the template and look at it | Every 3 months |

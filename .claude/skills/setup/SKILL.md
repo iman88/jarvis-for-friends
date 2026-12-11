@@ -34,7 +34,7 @@ Don't stop at the first failure. Work out why it failed (permissions, missing pr
 ## Step B: Node.js (the browser tool runs on it)
 
 Run `node -v`.
-- Version 22 or higher: ✅, go on. Older than 22 counts as old: Node 18 and 20 no longer get security fixes.
+- Version 24 or higher: ✅, go on. Older than 24 counts as old: Node 18 and 20 no longer get security fixes, and Node 22 support ends in April 2027.
 - **Windows, missing or old:** install it yourself with winget, which comes with Windows 10/11:
   `winget install --id OpenJS.NodeJS.LTS --exact --silent --accept-package-agreements --accept-source-agreements`
   Tell them first: "A Windows permission window will pop up. Click **Yes**." When it finishes, they must **close Claude Code and open it again** in the same folder (`/exit`, then `claude`), because only new windows see Node. Then re-check.
